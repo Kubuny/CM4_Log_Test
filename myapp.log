@@ -1,0 +1,22 @@
+INFO:__main__:Started
+INFO:mylib:Doing something
+INFO:__main__:Finished
+INFO:__main__:Started
+INFO:mylib:Doing something
+INFO:__main__:Finished
+INFO:__main__:Started
+INFO:mylib:Doing something
+INFO:__main__:Finished
+INFO:__main__:Started
+INFO:mylib:Doing something
+INFO:__main__:Finished
+INFO:__main__:Started
+INFO:mylib:Doing something
+INFO:__main__:Finished
+INFO:__main__:Started
+INFO:mylib:Doing something
+INFO:__main__:Finished
+CRITICAL:root:crit
+ERROR:root:error
+WARNING:root:warn
+INFO:root:info:tutorial
