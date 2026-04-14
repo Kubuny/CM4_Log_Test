@@ -1,0 +1,17 @@
+# /etc/systemd/system/log_test.service
+
+[Unit]
+Description=Python Log Test Service
+After=network.target
+
+[Service]
+# プログラムを実行するユーザー名（rokemaruなど）
+User=rokemaru
+# Pythonスクリプトのフルパス
+ExecStart=/usr/bin/python3 /home/rokemaru/myapp.py
+# ログがバッファリング（溜め込み）されて表示が遅れるのを防ぐ設定
+Environment=PYTHONUNBUFFERED=1
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
